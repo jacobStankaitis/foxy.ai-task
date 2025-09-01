@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Black">
+    <option name="sdkName" value="Python 3.12 (foxy_task)" />
+  </component>
+  <component name="GithubDefaultAccount">
+    <option name="defaultAccountId" value="3327f424-9815-45df-b998-a24bceac997d" />
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="Python 3.12 (foxy_task)" project-jdk-type="Python SDK" />
+</project>

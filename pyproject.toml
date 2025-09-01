@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "foxy-cli"
+version = "1.0.0"
+description = "A CLI tool for moderating structured conversations."
+readme = "README.md"
+requires-python = ">=3.6"
+license = { text = "-" }
+authors = [
+    { name = "Jacob Stankaitis", email = "jacob@verif.it" },
+]
+urls = { "Homepage" = "https://foxy.ai" }
+
+dependencies = [
+    "click==8.1.7",
+    "fastapi==0.114.0",
+    "ijson==3.3.0",
+    "pydantic==2.9.1",
+    "requests==2.32.3",
+    "tenacity==9.0.0",
+    "urllib3==2.2.2",
+]
+
+[project.scripts]
+foxy-cli = "app.cli.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]
+
+[tool.mypy]
+disable_error_code = "import-untyped"
+
+[tool.pytest.ini_options]
+addopts = "--cov=app --cov-report=html"
